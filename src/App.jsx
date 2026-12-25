@@ -1,12 +1,14 @@
 import Navbar from "./components/Navbar";
 import LoanForm from "./components/LoanForm";
 import Footer from "./components/Footer";
+import ServerWarmupBanner from "./components/ServerWarmupBanner";
 
 import "./styles/App.css";
 
 function App() {
   return (
     <div className="app">
+      <ServerWarmupBanner />
 
       <Navbar />
 
